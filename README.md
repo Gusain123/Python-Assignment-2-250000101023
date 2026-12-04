@@ -1,7 +1,7 @@
 # Python Programming Assignment 2
 
-**Student:** Abhishek Kumar  
-**Roll Number:** 250000101005  
+**Student:** ayush gusai   
+**Roll Number:** 250000101023  
 **Course:** B.Tech CSE, 2nd Year, Section A  
 **University:** Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
